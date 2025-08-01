@@ -1,0 +1,82 @@
+.container-page2 {
+  padding: 60px 40px;
+  height: 100vh;
+  background-color: #f9f9f9;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container-page2 h1 {
+  margin-top: 20px;
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.p-page2 {
+  font-size: 16px;
+  color: #555;
+  margin: 4px 0;
+}
+
+.p-page2-bold {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+  color: #222;
+}
+
+.container-images {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.container-images > div {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 250px;
+  text-align: center;
+}
+
+.container-images > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.container-images img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ✅ Mobile Styles */
+@media screen and (max-width: 768px) {
+  .container-images {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .container-images > div {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .container-page2 h1 {
+    font-size: 28px;
+  }
+
+  .p-page2 {
+    font-size: 14px;
+  }
+
+  .p-page2-bold {
+    font-size: 16px;
+  }
+}

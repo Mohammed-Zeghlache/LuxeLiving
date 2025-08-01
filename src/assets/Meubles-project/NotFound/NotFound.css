@@ -1,0 +1,46 @@
+.notfound-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f2f5;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.notfound-box {
+  background: #ffffff;
+  padding: 40px 60px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.notfound-title {
+  font-size: 96px;
+  font-weight: 800;
+  color: #ff4d4f;
+  margin-bottom: 10px;
+}
+
+.notfound-message {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background: #ff4d4f;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #d9363e;
+  transform: translateY(-2px);
+}

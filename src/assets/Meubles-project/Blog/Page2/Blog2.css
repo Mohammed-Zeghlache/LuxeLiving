@@ -1,0 +1,68 @@
+.container-blog2 {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  align-items: left;
+}
+
+.container-blog2 p {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.container-blog2 input[type="text"] {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s border;
+}
+
+.container-blog2 input[type="text"]:focus {
+  border-color: #b87742;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-top: 4px;
+  accent-color: #b87742;
+}
+
+.checkbox-group p {
+  font-size: 15px;
+  color: #444;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.btn-blog2 {
+  background-color: #b87742;
+  color: #fff;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-blog2:hover {
+  background-color: #a26937;
+  transform: scale(1.03);
+}

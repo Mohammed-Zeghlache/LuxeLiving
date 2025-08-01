@@ -1,0 +1,50 @@
+.container-page7 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #bfbebe;
+  padding: 0 40px;
+  height: 120px;
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.btn-p7 {
+  margin-right: 300px;
+  font-size: 17px;
+  font-weight: 500;
+  border: 2px solid #272727;
+  background: transparent;
+  color: #272727;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  height: 55px;
+  width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-p7:hover {
+  background-color: #272727;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .container-page7 {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .btn-p7 {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+}
+.h1-p7{
+    margin-left: 190px;
+}
